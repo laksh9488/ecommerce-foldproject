@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,quantity,order_date,status,rejection_reason
+O102,C004,P002,2,2026-02-12,Delivered,Duplicate Order ID; 
+O104,C009,P004,-1,2026-02-16,Delivered,Invalid Quantity (<= 0); 
+O107,,P001,1,2026-02-21,Pending,Missing Customer/Product ID; 

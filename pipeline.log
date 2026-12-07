@@ -1,0 +1,32 @@
+2026-12-06 23:05:25,203 - INFO - E-Commerce ETL Pipeline start aagiduchu...
+2026-12-06 23:05:25,217 - INFO - Total Raw Orders read: 8
+2026-12-06 23:05:25,240 - INFO - Valid Orders: 5 | Rejected Orders: 3
+2026-12-06 23:05:25,362 - INFO - Ella clean files, rejected report, matrum business reports save aagiduchu!
+2026-12-06 23:10:59,129 - INFO - E-Commerce ETL Pipeline start aagiduchu...
+2026-12-06 23:10:59,140 - INFO - Total Raw Orders read: 10
+2026-12-06 23:10:59,157 - INFO - Valid Orders: 7 | Rejected Orders: 3
+2026-12-06 23:10:59,241 - INFO - Ella clean files, rejected report, matrum business reports save aagiduchu!
+2026-12-06 23:16:36,231 - [MASTER PIPELINE] - ==========================================
+2026-12-06 23:16:36,238 - [MASTER PIPELINE] - 🚀 E-COMMERCE MASTER ETL PIPELINE STARTED
+2026-12-06 23:16:36,250 - [MASTER PIPELINE] - ==========================================
+2026-12-06 23:16:36,250 - [MASTER PIPELINE] - Starting step: ecommerce_etl.py...
+2026-12-06 23:16:39,718 - INFO - E-Commerce ETL Pipeline start aagiduchu...
+2026-12-06 23:16:39,728 - INFO - Total Raw Orders read: 10
+2026-12-06 23:16:39,745 - INFO - Valid Orders: 7 | Rejected Orders: 3
+2026-12-06 23:16:39,801 - INFO - Ella clean files, rejected report, matrum business reports save aagiduchu!
+2026-12-06 23:16:39,971 - [MASTER PIPELINE] - ✅ ecommerce_etl.py completed successfully!
+2026-12-06 23:16:39,973 - [MASTER PIPELINE] - Starting step: incremental_load.py...
+2026-12-06 23:16:42,223 - [MASTER PIPELINE] - ✅ incremental_load.py completed successfully!
+2026-12-06 23:16:42,236 - [MASTER PIPELINE] - 🎉 ALL STEPS COMPLETED IN 6.00 SECONDS!
+2026-12-06 23:17:32,586 - [MASTER PIPELINE] - ==========================================
+2026-12-06 23:17:32,586 - [MASTER PIPELINE] - 🚀 E-COMMERCE MASTER ETL PIPELINE STARTED
+2026-12-06 23:17:32,587 - [MASTER PIPELINE] - ==========================================
+2026-12-06 23:17:32,587 - [MASTER PIPELINE] - Starting step: ecommerce_etl.py...
+2026-12-06 23:17:36,577 - INFO - E-Commerce ETL Pipeline start aagiduchu...
+2026-12-06 23:17:36,593 - INFO - Total Raw Orders read: 10
+2026-12-06 23:17:36,621 - INFO - Valid Orders: 7 | Rejected Orders: 3
+2026-12-06 23:17:36,707 - INFO - Ella clean files, rejected report, matrum business reports save aagiduchu!
+2026-12-06 23:17:36,935 - [MASTER PIPELINE] - ✅ ecommerce_etl.py completed successfully!
+2026-12-06 23:17:36,935 - [MASTER PIPELINE] - Starting step: incremental_load.py...
+2026-12-06 23:17:39,102 - [MASTER PIPELINE] - ✅ incremental_load.py completed successfully!
+2026-12-06 23:17:39,103 - [MASTER PIPELINE] - 🎉 ALL STEPS COMPLETED IN 6.52 SECONDS!

@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,order_date,status
+O101,C001,P001,1,2026-02-11,Delivered
+O102,C004,P002,2,2026-02-12,Delivered
+O102,C004,P002,2,2026-02-12,Delivered
+O103,C007,P003,1,2026-02-15,Cancelled
+O104,C009,P004,-1,2026-02-16,Delivered
+O105,C010,P005,3,2026-02-18,Delivered
+O106,C001,P002,2,2026-02-20,Delivered
+O107,,P001,1,2026-02-21,Pending
+O108,C004,P003,1,2026-02-22,Delivered
+O109,C007,P005,2,2026-02-23,Delivered

@@ -1,0 +1,5 @@
+customer_id,customer_name,city,orders_count,total_spent
+C001,Rahul,Chennai,2,56200
+C010,Ravi,Hyderabad,1,12000
+C004,Karthik,Chennai,2,8700
+C007,Meena,Chennai,1,8000

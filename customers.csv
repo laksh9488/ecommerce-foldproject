@@ -1,0 +1,12 @@
+
+customer_id,customer_name,email,city,registration_date
+C001,Rahul,rahul@gmail.com,Chennai,2026-01-10
+C002,Priya,priya@gmail.com,Bangalore,2026-01-12
+C003,Arun,arun@gmail.com,Hyderabad,2026-01-15
+C004,Karthik,karthik@gmail.com,Chennai,2026-01-20
+C005,Divya,divya@gmail.com,Mumbai,2026-01-22
+C006,Suresh,suresh@gmail.com,Delhi,2026-01-25
+C007,Meena,meena@gmail.com,Chennai,2026-01-28
+C008,Vijay,vijay@gmail.com,Pune,2026-02-01
+C009,Anu,anu@gmail.com,Bangalore,2026-02-05
+C010,Ravi,ravi@gmail.com,Hyderabad,2026-02-10

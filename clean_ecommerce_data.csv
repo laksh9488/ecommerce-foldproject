@@ -1,0 +1,8 @@
+order_id,customer_id,product_id,quantity,order_date,status,customer_name,email,city,registration_date,product_name,category,price,total_amount
+O101,C001,P001,1,2026-02-11,Delivered,Rahul,rahul@gmail.com,Chennai,2026-01-10,Laptop,Electronics,55000,55000
+O102,C004,P002,2,2026-02-12,Delivered,Karthik,karthik@gmail.com,Chennai,2026-01-20,Wireless Mouse,Electronics,600,1200
+O103,C007,P003,1,2026-02-15,Cancelled,Meena,meena@gmail.com,Chennai,2026-01-28,Office Chair,Furniture,7500,7500
+O105,C010,P005,3,2026-02-18,Delivered,Ravi,ravi@gmail.com,Hyderabad,2026-02-10,Smart Watch,Electronics,4000,12000
+O106,C001,P002,2,2026-02-20,Delivered,Rahul,rahul@gmail.com,Chennai,2026-01-10,Wireless Mouse,Electronics,600,1200
+O108,C004,P003,1,2026-02-22,Delivered,Karthik,karthik@gmail.com,Chennai,2026-01-20,Office Chair,Furniture,7500,7500
+O109,C007,P005,2,2026-02-23,Delivered,Meena,meena@gmail.com,Chennai,2026-01-28,Smart Watch,Electronics,4000,8000
